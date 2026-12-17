@@ -1,9 +1,7 @@
 
 ---
-title: "The Evolution of Deep Learning"
+title: "From neurons to foundation models"
 ---
-
-# Understanding how machines learn.
 
 An interactive journey through the ideas, architectures and discoveries that shaped deep learning.
 
