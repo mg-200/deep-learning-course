@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="850" viewBox="0 0 1200 850">
+
+  <defs>
+    <style>
+      .heading {font: 600 30px Arial,sans-serif; fill:#303C42}
+      .subtitle {font: 14px Arial,sans-serif; fill:#718087}
+      .eyebrow {font: 600 11px Arial,sans-serif; letter-spacing:2px; fill:#718087}
+      .date {font: 600 12px Arial,sans-serif; letter-spacing:1px; fill:#647B83}
+      .name {font: 600 16px Arial,sans-serif; fill:#303C42}
+      .small-name {font: 600 14px Arial,sans-serif; fill:#303C42}
+      .body {font: 13px Arial,sans-serif; fill:#68777B}
+      .route {fill:none; stroke:#9AABB0; stroke-width:2.5;
+              stroke-dasharray:7 9; stroke-linecap:round}
+      .island {stroke-width:1.5}
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="850" fill="#F4F6F3"/>
+
+  <!-- Map contours -->
+  <g fill="none" stroke="#E2E8E2" stroke-width="1">
+    <path d="M0 170 Q180 110 330 175 T650 160 T1200 130"/>
+    <path d="M0 190 Q180 130 330 195 T650 180 T1200 150"/>
+    <path d="M0 710 Q180 650 360 715 T750 700 T1200 680"/>
+    <path d="M0 730 Q180 670 360 735 T750 720 T1200 700"/>
+    <path d="M900 0 Q850 150 950 250 T1050 480"/>
+    <path d="M920 0 Q870 150 970 250 T1070 480"/>
+  </g>
+
+  <!-- Header -->
+  <text x="65" y="65" class="eyebrow">THE EVOLUTION OF DEEP LEARNING</text>
+  <text x="65" y="110" class="heading">A voyage through neural networks</text>
+  <text x="65" y="140" class="subtitle">
+    Explore the discoveries that shaped modern artificial intelligence.
+  </text>
+
+  <!-- Historical route -->
+  <path class="route"
+        d="M140 365
+           C220 270 300 290 365 370
+           S490 560 590 520
+           S750 350 825 390
+           S980 570 1060 450"/>
+
+  <!-- Island 1 -->
+  <ellipse cx="145" cy="350" rx="112" ry="72"
+           fill="#DCE7E1" stroke="#B9CDC1" class="island"/>
+  <ellipse cx="145" cy="350" rx="103" ry="63"
+           fill="#E8EFE9" stroke="#C8D8CE"/>
+  <text x="145" y="323" text-anchor="middle" class="date">1943–1958</text>
+  <text x="145" y="351" text-anchor="middle" class="name">The origins</text>
+  <text x="145" y="374" text-anchor="middle" class="body">Artificial neurons</text>
+  <text x="145" y="393" text-anchor="middle" class="body">and perceptrons</text>
+
+  <!-- Island 2 -->
+  <ellipse cx="390" cy="435" rx="122" ry="80"
+           fill="#E3E8F0" stroke="#C1CBDC" class="island"/>
+  <ellipse cx="390" cy="435" rx="112" ry="70"
+           fill="#EDF0F5" stroke="#D0D8E4"/>
+  <text x="390" y="397" text-anchor="middle" class="date">1986–1997</text>
+  <text x="390" y="425" text-anchor="middle" class="small-name">New learning capabilities</text>
+  <text x="390" y="449" text-anchor="middle" class="body">Backpropagation</text>
+  <text x="390" y="468" text-anchor="middle" class="body">CNNs · LSTMs</text>
+
+  <!-- Island 3 -->
+  <ellipse cx="650" cy="500" rx="130" ry="82"
+           fill="#F0E5DE" stroke="#D9BFB1" class="island"/>
+  <ellipse cx="650" cy="500" rx="120" ry="72"
+           fill="#F6ECE6" stroke="#E4D0C5"/>
+  <text x="650" y="462" text-anchor="middle" class="date">2012–2015</text>
+  <text x="650" y="490" text-anchor="middle" class="name">Deep learning era</text>
+  <text x="650" y="514" text-anchor="middle" class="body">AlexNet · ResNet</text>
+  <text x="650" y="533" text-anchor="middle" class="body">Attention mechanisms</text>
+
+  <!-- Island 4 -->
+  <ellipse cx="920" cy="425" rx="130" ry="82"
+           fill="#E8E5F0" stroke="#C9C0DB" class="island"/>
+  <ellipse cx="920" cy="425" rx="120" ry="72"
+           fill="#F0EDF5" stroke="#D8D1E4"/>
+  <text x="920" y="387" text-anchor="middle" class="date">2017–TODAY</text>
+  <text x="920" y="415" text-anchor="middle" class="name">The Transformer era</text>
+  <text x="920" y="439" text-anchor="middle" class="body">Transformers · BERT · GPT</text>
+  <text x="920" y="458" text-anchor="middle" class="body">Foundation models</text>
+
+  <!-- Boat -->
+  <g transform="translate(780 355) rotate(-15)">
+    <path d="M-27 8 L27 8 L17 24 L-17 24 Z" fill="#547D83"/>
+    <path d="M0 -29 V7" stroke="#547D83" stroke-width="2"/>
+    <path d="M2 -26 L22 3 L2 3 Z" fill="#C98270"/>
+    <path d="M-2 -22 L-19 3 L-2 3 Z" fill="#8FA9BC"/>
+    <path d="M-29 27 Q0 34 29 27" fill="none"
+          stroke="#8FA9BC" stroke-width="2"/>
+  </g>
+
+  <!-- Historical milestones -->
+  <g>
+    <circle cx="145" cy="250" r="4" fill="#547D83"/>
+    <path d="M145 254 V278" stroke="#9AABB0" stroke-width="1.4"/>
+    <text x="145" y="235" text-anchor="middle" class="date">1943</text>
+
+    <circle cx="390" cy="315" r="4" fill="#547D83"/>
+    <path d="M390 319 V355" stroke="#9AABB0" stroke-width="1.4"/>
+    <text x="390" y="299" text-anchor="middle" class="date">1986</text>
+
+    <circle cx="650" cy="370" r="4" fill="#547D83"/>
+    <path d="M650 374 V418" stroke="#9AABB0" stroke-width="1.4"/>
+    <text x="650" y="354" text-anchor="middle" class="date">2012</text>
+
+    <circle cx="920" cy="300" r="4" fill="#547D83"/>
+    <path d="M920 304 V343" stroke="#9AABB0" stroke-width="1.4"/>
+    <text x="920" y="284" text-anchor="middle" class="date">2017</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="65" y="820" class="eyebrow">
+    A CONCEPTUAL MAP · ARCHITECTURES EVOLVE, COEXIST AND INFLUENCE ONE ANOTHER
+  </text>
+</svg>
