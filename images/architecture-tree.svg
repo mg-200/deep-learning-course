@@ -1,6 +1,7 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="850" viewBox="0 0 1200 850">
+     width="100%" height="100%" viewBox="0 0 1200 850"
+     preserveAspectRatio="xMidYMid meet">
 
   <defs>
     <style>
@@ -86,7 +87,7 @@
            S980 570 1060 450"/>
 
   <!-- Island 1: Origins -->
-  <a href="#origins" target="_top" aria-label="Explore the origins of neural networks">
+  <a href="../#origins" target="_top" aria-label="Explore the origins of neural networks">
     <g class="island-group" tabindex="0">
       <ellipse cx="145" cy="350" rx="112" ry="72"
                fill="#DCE7E1" stroke="#B9CDC1" class="island"/>
@@ -100,7 +101,7 @@
   </a>
 
   <!-- Island 2: Learning capabilities -->
-  <a href="#learning" target="_top" aria-label="Explore new learning capabilities">
+  <a href="../#learning" target="_top" aria-label="Explore new learning capabilities">
     <g class="island-group" tabindex="0">
       <ellipse cx="390" cy="435" rx="122" ry="80"
                fill="#E3E8F0" stroke="#C1CBDC" class="island"/>
@@ -114,7 +115,7 @@
   </a>
 
   <!-- Island 3: Deep learning -->
-  <a href="#deep-learning" target="_top" aria-label="Explore the deep learning era">
+  <a href="../#deep-learning" target="_top" aria-label="Explore the deep learning era">
     <g class="island-group" tabindex="0">
       <ellipse cx="650" cy="500" rx="130" ry="82"
                fill="#F0E5DE" stroke="#D9BFB1" class="island"/>
@@ -128,7 +129,7 @@
   </a>
 
   <!-- Island 4: Transformers -->
-  <a href="#transformers" target="_top" aria-label="Explore the Transformer era">
+  <a href="../#transformers" target="_top" aria-label="Explore the Transformer era">
     <g class="island-group" tabindex="0">
       <ellipse cx="920" cy="425" rx="130" ry="82"
                fill="#E8E5F0" stroke="#C9C0DB" class="island"/>
