@@ -17,7 +17,7 @@
   </defs>
 
   <!-- Background -->
-  <rect width="1200" height="850" fill="#F4F6F3"/>
+  <rect width="1200" height="850" fill="#F6F3EA"/>
 
   <!-- Map contours -->
   <g fill="none" stroke="#E2E8E2" stroke-width="1">
