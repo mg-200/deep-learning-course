@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="100%">
+  <style>
+    .year { font: bold 17px Arial; fill: #343A3B; }
+    .label { font: 14px Arial; fill: #737977; }
+    .line { stroke: #A8B9A1; stroke-width: 3; }
+  </style>
+
+  <line x1="80" y1="105" x2="920" y2="105" class="line"/>
+
+  <g>
+    <circle cx="100" cy="105" r="9" fill="#C98270"/>
+    <text x="100" y="65" text-anchor="middle" class="year">1943</text>
+    <text x="100" y="145" text-anchor="middle" class="label">Artificial</text>
+    <text x="100" y="165" text-anchor="middle" class="label">neuron</text>
+  </g>
+
+  <g>
+    <circle cx="300" cy="105" r="9" fill="#8FA9BC"/>
+    <text x="300" y="65" text-anchor="middle" class="year">1958</text>
+    <text x="300" y="145" text-anchor="middle" class="label">Perceptron</text>
+  </g>
+
+  <g>
+    <circle cx="500" cy="105" r="9" fill="#A8B9A1"/>
+    <text x="500" y="65" text-anchor="middle" class="year">1986</text>
+    <text x="500" y="145" text-anchor="middle" class="label">Backpropagation</text>
+  </g>
+
+  <g>
+    <circle cx="700" cy="105" r="9" fill="#C98270"/>
+    <text x="700" y="65" text-anchor="middle" class="year">2012</text>
+    <text x="700" y="145" text-anchor="middle" class="label">AlexNet</text>
+  </g>
+
+  <g>
+    <circle cx="900" cy="105" r="9" fill="#8FA9BC"/>
+    <text x="900" y="65" text-anchor="middle" class="year">2017</text>
+    <text x="900" y="145" text-anchor="middle" class="label">Transformers</text>
+  </g>
+
+  <text x="500" y="220" text-anchor="middle"
+        font-family="Georgia, serif" font-size="16"
+        fill="#737977">A brief history of deep learning</text>
+</svg>
