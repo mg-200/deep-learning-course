@@ -60,10 +60,8 @@ How did attention and Transformers lead to today's foundation models?
 
 
 <footer class="course-footer">
-  <div class="footer-title">The Evolution of deep learning</div>
-  <p>An interactive introduction to the history and architectures of deep learning.</p>
   <div class="footer-bottom">
-    <span>© 2026 · mg-200 </span>
+    <span>© 2026 · Your GitHub username</span>
     <span>Built with Quarto</span>
   </div>
 </footer>
