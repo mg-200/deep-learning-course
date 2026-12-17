@@ -33,4 +33,8 @@ Don't just read about neural networks. Change their inputs, explore their behavi
 
 Different neural network architectures emerged to solve different problems. Follow their evolution and explore how they connect.
 
-![](images/architecture-tree.svg){fig-alt="A map showing the historical evolution of deep learning architectures"}
+<object data="images/architecture-tree.svg"
+        type="image/svg+xml"
+        width="100%"
+        aria-label="Interactive map of deep learning history">
+</object>
