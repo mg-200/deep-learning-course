@@ -27,8 +27,6 @@ Neural networks are not one single architecture. Different approaches emerged to
 
 ## Dive into deep learning
 
-Don't just read about neural networks. Change their inputs, explore their behaviour and see how they learn.
-
 Different neural network architectures emerged to solve different problems. Follow their evolution and explore how they connect.
 
 <iframe
@@ -38,6 +36,9 @@ Different neural network architectures emerged to solve different problems. Foll
   style="border: none; display: block; max-width: 100%;"
   title="Interactive map of deep learning history">
 </iframe>
+
+
+Don't just read about neural networks. Change their inputs, explore their behaviour and see how they learn!
 
 ---
 
@@ -56,3 +57,13 @@ How did larger datasets, GPUs and deeper architectures transform the field?
 ## The Transformer era {#transformers}
 
 How did attention and Transformers lead to today's foundation models?
+
+
+<footer class="course-footer">
+  <div class="footer-title">The Evolution of deep learning</div>
+  <p>An interactive introduction to the history and architectures of deep learning.</p>
+  <div class="footer-bottom">
+    <span>© 2026 · mg-200 </span>
+    <span>Built with Quarto</span>
+  </div>
+</footer>
