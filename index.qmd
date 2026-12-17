@@ -15,6 +15,8 @@ Explore the history. Understand the architectures. Experiment with the concepts.
 
 From the first artificial neuron to today's foundation models, discover how neural networks evolved — and why.
 
+![](images/timeline.svg){fig-alt="Historical timeline of deep learning milestones" width=100%}
+
 ## Explore the architectures
 
 Neural networks are not one single architecture. Different approaches emerged to solve different problems.
