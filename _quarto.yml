@@ -2,8 +2,8 @@ project:
   type: website
 
 website:
-  title: "Deep Learning"
-  description: "An interactive introduction to deep learning"
+  title: "The Evolution of Deep Learning"
+  description: "An interactive journey through the history of deep learning, from artificial neurons to modern foundation models."
   navbar:
     left:
       - href: index.qmd
