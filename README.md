@@ -53,3 +53,8 @@ The planned course will cover:
 ## Contributing
 
 Suggestions, corrections and contributions are welcome. The goal is to develop an accessible, accurate and engaging introduction to deep learning.
+
+
+## Acknowledgements
+
+Guidance from OpenAI ChatGPT (GPT-6), 2026.
