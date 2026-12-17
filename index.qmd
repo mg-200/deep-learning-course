@@ -25,19 +25,17 @@ Neural networks are not one single architecture. Different approaches emerged to
 - **Attention** — learning which information matters.
 - **Transformers** — combining attention and other components into powerful architectures.
 
-## Learn by experimenting
+## Dive into deep learning
 
 Don't just read about neural networks. Change their inputs, explore their behaviour and see how they learn.
-
-## Start exploring
 
 Different neural network architectures emerged to solve different problems. Follow their evolution and explore how they connect.
 
 <iframe
   src="images/architecture-tree.svg"
   width="100%"
-  height="850"
-  style="border: none;"
+  height="780"
+  style="border: none; display: block; max-width: 100%;"
   title="Interactive map of deep learning history">
 </iframe>
 
