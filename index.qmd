@@ -33,4 +33,6 @@ Don't just read about neural networks. Change their inputs, explore their behavi
 
 ## Start exploring
 
-A hands-on introduction to deep learning, from the fundamentals to modern architectures.
+Different neural network architectures emerged to solve different problems. Follow their evolution and explore how they connect.
+
+![](images/architecture-tree.svg){fig-alt="A map showing the historical evolution of deep learning architectures"}
