@@ -1,6 +1,6 @@
 
 ---
-title: "Deep Learning"
+title: "The Evolution of Deep Learning"
 ---
 
 # Understanding how machines learn.
