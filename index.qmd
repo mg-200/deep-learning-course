@@ -1,0 +1,34 @@
+
+---
+title: "Deep Learning"
+---
+
+# Understanding how machines learn.
+
+An interactive journey through the ideas, architectures and discoveries that shaped deep learning.
+
+Explore the history. Understand the architectures. Experiment with the concepts.
+
+---
+
+## A journey through deep learning
+
+From the first artificial neuron to today's foundation models, discover how neural networks evolved — and why.
+
+## Explore the architectures
+
+Neural networks are not one single architecture. Different approaches emerged to solve different problems.
+
+- **Feed-forward networks** — the foundations of neural computation.
+- **Convolutional neural networks** — learning spatial patterns.
+- **Recurrent neural networks** — modelling sequential information.
+- **Attention** — learning which information matters.
+- **Transformers** — combining attention and other components into powerful architectures.
+
+## Learn by experimenting
+
+Don't just read about neural networks. Change their inputs, explore their behaviour and see how they learn.
+
+## Start exploring
+
+A hands-on introduction to deep learning, from the fundamentals to modern architectures.
