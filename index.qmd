@@ -33,11 +33,13 @@ Don't just read about neural networks. Change their inputs, explore their behavi
 
 Different neural network architectures emerged to solve different problems. Follow their evolution and explore how they connect.
 
-<object data="images/architecture-tree.svg"
-        type="image/svg+xml"
-        width="100%"
-        aria-label="Interactive map of deep learning history">
-</object>
+<iframe
+  src="images/architecture-tree.svg"
+  width="100%"
+  height="850"
+  style="border: none;"
+  title="Interactive map of deep learning history">
+</iframe>
 
 ---
 
@@ -47,7 +49,7 @@ How did the first artificial neurons and perceptrons work?
 
 ## New learning capabilities {#learning}
 
-How did backpropagation make it possible to train deeper networks, and why did CNNs and LSTMs emerge?
+How did backpropagation make it possible to train deeper networks?
 
 ## The deep learning era {#deep-learning}
 
@@ -55,4 +57,4 @@ How did larger datasets, GPUs and deeper architectures transform the field?
 
 ## The Transformer era {#transformers}
 
-How did attention and the Transformer architecture lead to today's foundation models?
+How did attention and Transformers lead to today's foundation models?
