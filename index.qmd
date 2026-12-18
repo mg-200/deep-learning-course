@@ -192,32 +192,82 @@ Change the inputs, weights and bias. Observe how they affect the neuron's output
   padding: 1.5rem;
   margin: 1.5rem 0;
 }
-.neuron-controls {
+
+.neuron-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem 2rem;
+  gap: 2rem;
 }
-.neuron-controls label {
+
+.neuron-grid h4 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.neuron-grid label,
+.bias-control label {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
   font-size: 0.9rem;
 }
-.neuron-controls input { width: 100%; accent-color: #547D83; }
-.neuron-controls output { font-weight: 600; }
+
+.neuron-grid output,
+.bias-control output {
+  font-weight: 600;
+}
+
+.neuron-grid input,
+.bias-control input {
+  width: 100%;
+  accent-color: #547D83;
+}
+
+.bias-control {
+  max-width: 50%;
+  margin-top: 1rem;
+}
+
 .neuron-result {
   margin-top: 1.5rem;
   padding: 1rem;
   background: white;
   border-radius: 8px;
 }
-.neuron-result p { margin: 0.5rem 0; color: #68777B; }
-#weighted-sum { font-size: 1.8rem; font-weight: 600; }
-#neuron-output { font-size: 1.2rem; font-weight: 600; }
-.output-active { color: #547D83; }
-.output-inactive { color: #C98270; }
+
+.neuron-result p {
+  margin: 0.5rem 0;
+  color: #68777B;
+}
+
+#weighted-sum {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+#neuron-output {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.output-active {
+  color: #547D83;
+}
+
+.output-inactive {
+  color: #C98270;
+}
+
 @media (max-width: 600px) {
-  .neuron-controls { grid-template-columns: 1fr; }
+  .neuron-grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .bias-control {
+    max-width: 100%;
+  }
 }
 </style>
 
