@@ -44,7 +44,99 @@ Don't just read about neural networks. Change their inputs, explore their behavi
 
 ## The origins {#origins}
 
-How did the first artificial neurons and perceptrons work?
+### The idea of an artificial neuron
+
+Before deep learning existed, researchers were already asking a fascinating question:
+
+*Could we build a machine that learns by taking inspiration from the human brain?*
+
+In 1943, neurophysiologist Warren McCulloch and mathematician Walter Pitts proposed a mathematical model of a simplified biological neuron. Their work showed how networks of simple neuron-like units could perform logical computations.
+
+This was an important starting point: instead of treating intelligence as something mysterious, researchers could begin to describe aspects of it mathematically.
+
+### 1943 — McCulloch and Pitts: the artificial neuron
+
+Biological neurons receive signals from other neurons. Depending on the combined signals they receive, they may generate an electrical impulse.
+
+McCulloch and Pitts translated this general idea into a simplified mathematical model:
+
+- **Inputs:** signals arriving from other neurons.
+- **Integration:** the neuron combines incoming signals.
+- **Threshold:** if the combined signal reaches a certain level, the neuron activates.
+- **Output:** the neuron produces either an active or inactive signal.
+
+The original model used binary signals and threshold-based activation. It was a simplified mathematical abstraction, not a realistic simulation of a biological neuron.
+
+### 1958 — Rosenblatt: the perceptron
+
+The next major step came from psychologist Frank Rosenblatt, who introduced the perceptron.
+
+Unlike the earlier McCulloch–Pitts model, the perceptron could adjust its connection weights using examples. This introduced an important idea: **a neural network could learn from data rather than relying entirely on manually specified rules.**
+
+Consider a simple classification task: deciding whether an email is spam.
+
+The perceptron receives numerical inputs representing features of the email. Each input has an associated weight, representing its influence on the final decision.
+
+The model combines these inputs and produces a prediction.
+
+### How does an artificial neuron work?
+
+```{mermaid}
+flowchart LR
+    A["Input x₁"] --> D["Weighted sum"]
+    B["Input x₂"] --> D
+    C["Input x₃"] --> D
+    D --> E["Activation function"]
+    E --> F["Prediction ŷ"]
+```
+
+A simplified modern representation of a perceptron is:
+
+\[
+z = w_1x_1 + w_2x_2 + \cdots + w_nx_n + b
+\]
+
+Here:
+
+- \(x_i\) represents an input feature.
+- \(w_i\) represents the weight assigned to that feature.
+- \(b\) is the bias, which shifts the activation threshold.
+- \(z\) is the weighted sum of the inputs.
+
+The neuron then applies an activation function. For a basic perceptron, this is a step function:
+
+\[
+\hat{y} =
+\begin{cases}
+1 & \text{if } z \geq 0\\
+0 & \text{if } z < 0
+\end{cases}
+\]
+
+The result is a binary prediction.
+
+**The key insight:** changing the weights changes how the neuron responds to its inputs. Learning means adjusting those weights so that the model produces more accurate predictions.
+
+### Why was this important?
+
+The perceptron introduced a fundamental principle that remains central to deep learning: models can learn useful patterns by adjusting numerical parameters based on data.
+
+However, early perceptrons had important limitations. A single-layer perceptron can only learn linearly separable classification problems. It cannot, for example, learn the XOR function.
+
+Researchers would need new methods for training networks with multiple layers.
+
+### Key takeaway
+
+The period from 1943 to 1958 established two foundational ideas:
+
+1. **Artificial neurons:** simple mathematical units can process signals and produce outputs.
+2. **Learning from examples:** the connections between these units can be adjusted to improve predictions.
+
+These ideas laid the groundwork for the neural networks that followed.
+
+References:
+- McCulloch, W. S. & Pitts, W. (1943). A logical calculus of the ideas immanent in nervous activity. Bulletin of Mathematical Biophysics, 5, 115–133.
+- Rosenblatt, F. (1958). The perceptron: A probabilistic model for information storage and organization in the brain. Psychological Review, 65(6), 386–408.
 
 ## New learning capabilities {#learning}
 
