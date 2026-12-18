@@ -46,9 +46,7 @@ Don't just read about neural networks. Change their inputs, explore their behavi
 
 ### The idea of an artificial neuron
 
-Before deep learning existed, researchers were already asking a fascinating question:
-
-*Could we build a machine that learns by taking inspiration from the human brain?*
+Before deep learning existed, researchers were already asking a fascinating question: *Could we build a machine that learns by taking inspiration from the human brain?*
 
 In 1943, neurophysiologist Warren McCulloch and mathematician Walter Pitts proposed a mathematical model of a simplified biological neuron. Their work showed how networks of simple neuron-like units could perform logical computations.
 
@@ -92,9 +90,9 @@ flowchart LR
 
 A simplified modern representation of a perceptron is:
 
-\[
-z = w_1x_1 + w_2x_2 + \cdots + w_nx_n + b
-\]
+$$
+z = \sum_{i=1}^{n} w_i x_i + b
+$$
 
 Here:
 
@@ -105,13 +103,13 @@ Here:
 
 The neuron then applies an activation function. For a basic perceptron, this is a step function:
 
-\[
+$$
 \hat{y} =
 \begin{cases}
-1 & \text{if } z \geq 0\\
+1 & \text{if } z \geq 0 \\
 0 & \text{if } z < 0
 \end{cases}
-\]
+$$
 
 The result is a binary prediction.
 
@@ -134,9 +132,11 @@ The period from 1943 to 1958 established two foundational ideas:
 
 These ideas laid the groundwork for the neural networks that followed.
 
-References:
-- McCulloch, W. S. & Pitts, W. (1943). A logical calculus of the ideas immanent in nervous activity. Bulletin of Mathematical Biophysics, 5, 115–133.
-- Rosenblatt, F. (1958). The perceptron: A probabilistic model for information storage and organization in the brain. Psychological Review, 65(6), 386–408.
+### References
+
+- McCulloch, W. S. & Pitts, W. (1943). *A logical calculus of the ideas immanent in nervous activity*. Bulletin of Mathematical Biophysics, 5, 115–133.
+
+- Rosenblatt, F. (1958). *The perceptron: A probabilistic model for information storage and organization in the brain*. Psychological Review, 65(6), 386–408.
 
 ## New learning capabilities {#learning}
 
