@@ -139,19 +139,40 @@ These ideas laid the groundwork for the neural networks that followed.
 
 Change the inputs, weights and bias. Observe how they affect the neuron's output.
 
-<div class="neuron-controls">
+<div class="neuron-grid">
 
-<label>Input x₁: <input type="range" id="x1" min="0" max="1" step="0.1" value="1"> <output id="x1v">1.0</output></label>
-<label>Weight w₁: <input type="range" id="w1" min="-2" max="2" step="0.1" value="1"> <output id="w1v">1.0</output></label>
+  <div>
+    <h4>Inputs</h4>
+    <label>Input x₁ <output id="x1v">1.0</output>
+      <input type="range" id="x1" min="0" max="1" step="0.1" value="1">
+    </label>
+    <label>Input x₂ <output id="x2v">1.0</output>
+      <input type="range" id="x2" min="0" max="1" step="0.1" value="1">
+    </label>
+    <label>Input x₃ <output id="x3v">0.0</output>
+      <input type="range" id="x3" min="0" max="1" step="0.1" value="0">
+    </label>
+  </div>
 
-<label>Input x₂: <input type="range" id="x2" min="0" max="1" step="0.1" value="1"> <output id="x2v">1.0</output></label>
-<label>Weight w₂: <input type="range" id="w2" min="-2" max="2" step="0.1" value="1"> <output id="w2v">1.0</output></label>
+  <div>
+    <h4>Weights</h4>
+    <label>Weight w₁ <output id="w1v">1.0</output>
+      <input type="range" id="w1" min="-2" max="2" step="0.1" value="1">
+    </label>
+    <label>Weight w₂ <output id="w2v">1.0</output>
+      <input type="range" id="w2" min="-2" max="2" step="0.1" value="1">
+    </label>
+    <label>Weight w₃ <output id="w3v">1.0</output>
+      <input type="range" id="w3" min="-2" max="2" step="0.1" value="1">
+    </label>
+  </div>
 
-<label>Input x₃: <input type="range" id="x3" min="0" max="1" step="0.1" value="0"> <output id="x3v">0.0</output></label>
-<label>Weight w₃: <input type="range" id="w3" min="-2" max="2" step="0.1" value="1"> <output id="w3v">1.0</output></label>
+</div>
 
-<label>Bias b: <input type="range" id="bias" min="-3" max="3" step="0.1" value="-1.5"> <output id="biasv">-1.5</output></label>
-
+<div class="bias-control">
+  <label>Bias b <output id="biasv">-1.5</output>
+    <input type="range" id="bias" min="-3" max="3" step="0.1" value="-1.5">
+  </label>
 </div>
 
 <div class="neuron-result">
@@ -225,7 +246,9 @@ document.addEventListener("DOMContentLoaded", function () {
     document.getElementById("weighted-sum").textContent = z.toFixed(2);
 
     const result = document.getElementById("neuron-output");
-    result.textContent = output === 1 ? "1 — Active" : "0 — Inactive";
+    result.textContent = output === 1
+  ? "Output: 1 · Active"
+  : "Output: 0 · Inactive";
     result.className = output === 1 ? "output-active" : "output-inactive";
   }
 
@@ -237,6 +260,32 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+What are you changing?
+
+- Inputs (\(x\)): represent information received by the neuron. In this demonstration, each input ranges from 0 to 1.
+
+- Weights (\(w\)): determine how strongly each input contributes to the calculation. A positive weight increases the weighted sum; a negative weight decreases it. A weight close to zero has little influence.
+
+- Bias (\(b\)): shifts the value of the weighted sum independently of the inputs. It helps determine how easily the neuron activates.
+The neuron calculates:
+
+$$
+z = w_1x_1+w_2x_2+w_3x_3+b
+$$
+
+It then applies a step function:
+
+- If \(z \geq 0\), the output is 1 (active).
+
+- If \(z < 0\), the output is 0 (inactive).
+
+Try this:
+1. Set all inputs to zero. What happens to the output?
+2. Increase one input while keeping its weight positive. What changes?
+3. Change that weight to a negative value. What happens now?
+4. Adjust the bias. Can you make the neuron activate even when all inputs are zero?
+
+Remember: changing an input changes the information arriving at the neuron; changing a weight changes how the neuron interprets that information.
 
 ### References
 
