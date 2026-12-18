@@ -133,6 +133,8 @@ The period from 1943 to 1958 established two foundational ideas:
 These ideas laid the groundwork for the neural networks that followed.
 
 
+
+```{=html}
 <div class="neuron-experiment">
 
   <h3>Experiment: Build an artificial neuron</h3>
@@ -183,7 +185,6 @@ These ideas laid the groundwork for the neural networks that followed.
   <div class="neuron-result">
     <p>Weighted sum</p>
     <div id="weighted-sum">0.50</div>
-
     <p>Neuron output</p>
     <div id="neuron-output" class="output-active">Output: 1 · Active</div>
   </div>
@@ -279,16 +280,13 @@ These ideas laid the groundwork for the neural networks that followed.
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-
   const ids = ["x1", "w1", "x2", "w2", "x3", "w3", "bias"];
 
   function updateNeuron() {
     const values = {};
 
     ids.forEach(id => {
-      const input = document.getElementById(id);
-      const value = Number(input.value);
-
+      const value = Number(document.getElementById(id).value);
       values[id] = value;
       document.getElementById(id + "v").textContent = value.toFixed(1);
     });
@@ -319,9 +317,10 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   updateNeuron();
-
 });
 </script>
+```
+
 
 
 What are you changing?
