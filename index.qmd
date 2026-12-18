@@ -96,10 +96,10 @@ $$
 
 Here:
 
-- \(x_i\) represents an input feature.
-- \(w_i\) represents the weight assigned to that feature.
-- \(b\) is the bias, which shifts the activation threshold.
-- \(z\) is the weighted sum of the inputs.
+- $x_i$ represents an input feature.
+- $w_i$ represents the weight assigned to that feature.
+- $b$ is the bias, which shifts the activation threshold.
+- $z$ is the weighted sum of the inputs.
 
 The neuron then applies an activation function. For a basic perceptron, this is a step function:
 
@@ -131,6 +131,112 @@ The period from 1943 to 1958 established two foundational ideas:
 2. **Learning from examples:** the connections between these units can be adjusted to improve predictions.
 
 These ideas laid the groundwork for the neural networks that followed.
+
+
+<div class="neuron-experiment">
+
+### Experiment: Build an artificial neuron
+
+Change the inputs, weights and bias. Observe how they affect the neuron's output.
+
+<div class="neuron-controls">
+
+<label>Input x₁: <input type="range" id="x1" min="0" max="1" step="0.1" value="1"> <output id="x1v">1.0</output></label>
+<label>Weight w₁: <input type="range" id="w1" min="-2" max="2" step="0.1" value="1"> <output id="w1v">1.0</output></label>
+
+<label>Input x₂: <input type="range" id="x2" min="0" max="1" step="0.1" value="1"> <output id="x2v">1.0</output></label>
+<label>Weight w₂: <input type="range" id="w2" min="-2" max="2" step="0.1" value="1"> <output id="w2v">1.0</output></label>
+
+<label>Input x₃: <input type="range" id="x3" min="0" max="1" step="0.1" value="0"> <output id="x3v">0.0</output></label>
+<label>Weight w₃: <input type="range" id="w3" min="-2" max="2" step="0.1" value="1"> <output id="w3v">1.0</output></label>
+
+<label>Bias b: <input type="range" id="bias" min="-3" max="3" step="0.1" value="-1.5"> <output id="biasv">-1.5</output></label>
+
+</div>
+
+<div class="neuron-result">
+  <p>Weighted sum</p>
+  <div id="weighted-sum">0.50</div>
+  <p>Neuron output</p>
+  <div id="neuron-output" class="output-active">1 — Active</div>
+</div>
+
+</div>
+
+<style>
+.neuron-experiment {
+  background: #F4F6F3;
+  border: 1px solid #D8DED7;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+.neuron-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 2rem;
+}
+.neuron-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+.neuron-controls input { width: 100%; accent-color: #547D83; }
+.neuron-controls output { font-weight: 600; }
+.neuron-result {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+}
+.neuron-result p { margin: 0.5rem 0; color: #68777B; }
+#weighted-sum { font-size: 1.8rem; font-weight: 600; }
+#neuron-output { font-size: 1.2rem; font-weight: 600; }
+.output-active { color: #547D83; }
+.output-inactive { color: #C98270; }
+@media (max-width: 600px) {
+  .neuron-controls { grid-template-columns: 1fr; }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const ids = ["x1", "w1", "x2", "w2", "x3", "w3", "bias"];
+
+  function updateNeuron() {
+    const values = {};
+
+    ids.forEach(id => {
+      const input = document.getElementById(id);
+      const value = Number(input.value);
+      values[id] = value;
+      document.getElementById(id + "v").textContent = value.toFixed(1);
+    });
+
+    const z =
+      values.w1 * values.x1 +
+      values.w2 * values.x2 +
+      values.w3 * values.x3 +
+      values.bias;
+
+    const output = z >= 0 ? 1 : 0;
+
+    document.getElementById("weighted-sum").textContent = z.toFixed(2);
+
+    const result = document.getElementById("neuron-output");
+    result.textContent = output === 1 ? "1 — Active" : "0 — Inactive";
+    result.className = output === 1 ? "output-active" : "output-inactive";
+  }
+
+  ids.forEach(id => {
+    document.getElementById(id).addEventListener("input", updateNeuron);
+  });
+
+  updateNeuron();
+});
+</script>
+
 
 ### References
 
